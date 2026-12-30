@@ -1,0 +1,43 @@
+# Simulation outputs (Vivado xsim / Icarus Verilog / Verilator / Questasim)
+tb/sim_work/
+xsim.dir/
+*.wdb
+*.vcd
+*.fst
+*.ghw
+*.vvp
+*.sdb
+*.rlx
+*.log
+*.jou
+*.pb
+*.str
+*.backup.*
+obj_dir/
+work/
+transcript
+vsim.wlf
+
+# Synthesis & P&R artifacts (Cadence / Synopsys / OpenLane)
+outputs/
+reports/
+fv/
+.cadence/
+*.cmd
+*.logv
+
+# Archives
+*.zip
+*.tar.gz
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
